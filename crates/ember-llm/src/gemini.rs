@@ -839,7 +839,8 @@ mod tests {
 
     #[test]
     fn test_stream_chunk_not_done_without_finish_reason() {
-        let json = r#"{"candidates":[{"content":{"role":"model","parts":[{"text":"still going"}]}}]}"#;
+        let json =
+            r#"{"candidates":[{"content":{"role":"model","parts":[{"text":"still going"}]}}]}"#;
         let parsed: GeminiStreamResponse = serde_json::from_str(json).unwrap();
         let candidate = parsed.candidates.first().unwrap();
         let done = candidate.finish_reason.is_some();

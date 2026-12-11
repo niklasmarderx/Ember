@@ -520,7 +520,9 @@ impl ModelRegistry {
             id: "gemini-2.0-flash-exp".to_string(),
             name: "Gemini 2.0 Flash (exp)".to_string(),
             provider: "gemini".to_string(),
-            description: Some("Experimental Gemini 2.0 Flash — use gemini-2.0-flash instead".to_string()),
+            description: Some(
+                "Experimental Gemini 2.0 Flash — use gemini-2.0-flash instead".to_string(),
+            ),
             context_window: 1000000,
             max_output_tokens: 8192,
             input_price_per_1k: 0.0,

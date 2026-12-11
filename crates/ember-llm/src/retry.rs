@@ -410,8 +410,8 @@ mod tests {
             .with_initial_delay(Duration::from_millis(1))
             .with_jitter(false);
 
-        let request = crate::CompletionRequest::new("mock-model")
-            .with_message(crate::Message::user("hello"));
+        let request =
+            crate::CompletionRequest::new("mock-model").with_message(crate::Message::user("hello"));
 
         let result = complete_with_retry(&provider, request, &config).await;
         assert!(result.is_err());

@@ -13,10 +13,10 @@
 #![allow(clippy::module_name_repetitions)]
 
 use anyhow::{Context, Result};
-use futures::future::join_all;
 use clap::{Parser, Subcommand, ValueEnum};
 use clap_complete::Shell;
 use colored::Colorize;
+use futures::future::join_all;
 use tracing_subscriber::{
     fmt::{self, format::FmtSpan},
     layer::SubscriberExt,
@@ -1060,7 +1060,7 @@ async fn run() -> Result<()> {
             let futures = model_list.iter().map(|model| {
                 crate::commands::bench::bench_models(&config, &task, std::slice::from_ref(model))
             });
-            
+
             let results_nested = join_all(futures).await;
             let results: Vec<_> = results_nested.into_iter().flatten().collect();
             for r in &results {
