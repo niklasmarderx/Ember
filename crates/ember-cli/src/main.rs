@@ -1058,7 +1058,7 @@ async fn run() -> Result<()> {
             println!("  {}", "─".repeat(65));
 
             let futures = model_list.iter().map(|model| {
-                crate::commands::bench::bench_models(&config, &task, &vec![model.clone()])
+                crate::commands::bench::bench_models(&config, &task, std::slice::from_ref(model))
             });
             
             let results_nested = join_all(futures).await;
