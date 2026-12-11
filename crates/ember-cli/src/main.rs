@@ -11,8 +11,9 @@
 #![allow(clippy::manual_div_ceil)]
 #![allow(clippy::derivable_impls)]
 #![allow(clippy::module_name_repetitions)]
-use futures::future::join_all;
+
 use anyhow::{Context, Result};
+use futures::future::join_all;
 use clap::{Parser, Subcommand, ValueEnum};
 use clap_complete::Shell;
 use colored::Colorize;
