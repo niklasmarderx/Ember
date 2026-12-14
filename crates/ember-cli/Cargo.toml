@@ -68,7 +68,7 @@ tokio-stream = "0.1"
 textwrap = "0.16"
 
 # Line editing / input history
-rustyline = "14.0"
+rustyline = "17.0"
 
 # Table formatting
 tabled = "0.14"
