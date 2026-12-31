@@ -97,7 +97,7 @@ regex = "1"
 
 # WASM runtime (for plugins)
 wasmtime = "43"
-wasmtime-wasi = "43"
+wasmtime-wasi = "44"
 
 # TUI (Terminal UI)
 ratatui = "0.27"
