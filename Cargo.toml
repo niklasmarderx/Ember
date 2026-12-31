@@ -96,7 +96,7 @@ dirs = "6"
 regex = "1"
 
 # WASM runtime (for plugins)
-wasmtime = "43"
+wasmtime = "44"
 wasmtime-wasi = "44"
 
 # TUI (Terminal UI)
