@@ -3,8 +3,10 @@ updates:
   - package-ecosystem: cargo
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     open-pull-requests-limit: 5
     labels:
       - dependencies
@@ -12,8 +14,10 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     open-pull-requests-limit: 5
     labels:
       - dependencies
