@@ -54,7 +54,7 @@ futures-util = "0.3"
 async-stream = "0.3"
 
 # Template engine (optional)
-askama = { version = "0.12", optional = true }
+askama = { version = "0.16", optional = true }
 
 # Embedded static files
 rust-embed = "8.5"
