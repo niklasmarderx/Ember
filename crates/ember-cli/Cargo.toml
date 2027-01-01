@@ -48,7 +48,7 @@ ratatui = { workspace = true, optional = true }
 colored = "2.1"
 
 # Markdown parsing
-pulldown-cmark = "0.12"
+pulldown-cmark = "0.13"
 
 # Syntax highlighting
 syntect = { version = "5.2", default-features = false, features = ["default-fancy"] }
